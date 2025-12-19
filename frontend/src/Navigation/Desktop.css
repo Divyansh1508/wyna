@@ -1,0 +1,193 @@
+/* Modern WYNA Navigation Styling - Red & Gold Theme */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  box-shadow: 0 4px 12px rgba(204, 0, 0, 0.25);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: linear-gradient(135deg, #8b0000 0%, #cc0000 100%);
+  border-bottom: 2px solid #ffd700;
+}
+
+/* Logo Styling */
+nav .logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 150px;
+}
+
+nav .logo a {
+  text-decoration: none;
+  color: #ffd700;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-text {
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 3px;
+  color: #ffd700;
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+.logo-text:hover {
+  color: #ffed4e;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.logo-subtitle {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #ffe6e6;
+  text-transform: uppercase;
+  margin: 2px 0 0 0;
+  font-weight: 500;
+}
+
+/* Navigation Items */
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  list-style-type: none;
+}
+
+nav ul li a {
+  display: block;
+  margin: 0;
+  padding: 8px 18px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+nav ul li a:hover {
+  border-bottom: 2px solid #ffd700;
+  color: #ffd700;
+  background: rgba(255, 215, 0, 0.1);
+}
+
+.nav-link-active {
+  border-bottom: 2px solid #ffd700;
+  color: #ffd700;
+}
+
+/* Navigation Icons */
+.nav-icon-link {
+  display: flex !important;
+  align-items: center;
+  padding: 8px 16px !important;
+  color: #ffd700;
+  font-size: 20px;
+  transition: all 0.3s ease;
+  border: none !important;
+}
+
+.nav-icon-link:hover {
+  color: #ffed4e;
+  border: none !important;
+  transform: scale(1.1);
+}
+
+.nav-icon {
+  font-size: 22px;
+  transition: all 0.3s ease;
+}
+
+.nav-badge {
+  color: #d4af37 !important;
+}
+
+/* Button Styling */
+.nav-login-btn {
+  background-color: #1a1a1a !important;
+  color: white !important;
+  padding: 8px 24px !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  border-radius: 0 !important;
+  transition: all 0.3s ease !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px;
+}
+
+.nav-login-btn:hover {
+  background-color: #d4af37 !important;
+  color: #1a1a1a !important;
+}
+
+.nav-logout-btn {
+  color: #1a1a1a !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  padding: 8px 12px !important;
+  transition: all 0.3s ease !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px;
+}
+
+.nav-logout-btn:hover {
+  color: #d4af37 !important;
+}
+
+/* Icon Span */
+.nav-icon-span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 900px) {
+  .nav ul {
+    display: none;
+  }
+
+  .nav {
+    display: block;
+  }
+}
+
+@media (min-width: 900px) and (max-width: 1096px) {
+  .nav {
+    padding: 12px 20px;
+  }
+
+  nav ul li a {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav {
+    padding: 10px 15px;
+  }
+
+  .logo-text {
+    font-size: 22px;
+  }
+
+  .logo-subtitle {
+    font-size: 9px;
+  }
+}

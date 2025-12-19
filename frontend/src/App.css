@@ -1,0 +1,153 @@
+/* Global WYNA Styles - Red & Gold Theme */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #cc0000;
+}
+
+/* Main Container */
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Active State */
+.active {
+  color: #ffd700;
+  border-bottom: 2px solid #ffd700;
+}
+
+/* Button Styling */
+button {
+  font-family: "Poppins", sans-serif;
+}
+
+.all-btn {
+  width: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+/* Toast Container */
+.toastContainerBox {
+  display: flex;
+  width: 300px;
+  z-index: 1000;
+  margin: 50px auto;
+}
+
+/* Main Margin */
+.margin {
+  margin-top: 120px;
+  width: 100%;
+  padding: 0;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cc0000;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b0000;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 960px) {
+  .all-btn {
+    width: 100%;
+  }
+
+  .margin {
+    margin-top: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .recharts-responsive-container {
+    width: 100%;
+  }
+
+  body {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .margin {
+    margin-top: 60px;
+  }
+
+  .toastContainerBox {
+    width: 280px;
+  }
+}
+
+/* Utility Classes */
+.section-divider {
+  height: 1px;
+  background: #f0f0f0;
+  margin: 40px 0;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-muted {
+  color: #999;
+}
+
+.text-red {
+  color: #cc0000;
+}
+
+.text-gold {
+  color: #ffd700;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-50%);
+  }
+
+  100% {
+    transform: translateY(-100%);
+  }
+}

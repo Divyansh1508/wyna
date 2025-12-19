@@ -1,0 +1,173 @@
+/* Modern Category Card Styling - Red & Gold Theme */
+
+.link {
+  text-decoration: none;
+  display: block;
+}
+
+.mainCard {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 2px 8px rgba(204, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid #ffe6e6;
+}
+
+.mainCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(204, 0, 0, 0.2);
+  border-color: #cc0000;
+}
+
+.imageContainer {
+  position: relative;
+  overflow: hidden;
+  height: 280px;
+  width: 100%;
+}
+
+.mainImg {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: all 0.3s ease;
+  display: block;
+}
+
+.mainCard:hover .mainImg {
+  transform: scale(1.08);
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(139, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.mainCard:hover .overlay {
+  opacity: 1;
+}
+
+.exploreBtn {
+  background-color: #ffd700 !important;
+  color: #8b0000 !important;
+  padding: 10px 28px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  font-size: 13px !important;
+  border-radius: 0 !important;
+  transition: all 0.3s ease !important;
+}
+
+.exploreBtn:hover {
+  background-color: white !important;
+  color: #8b0000 !important;
+}
+
+/* Content */
+.content {
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.imgTitle {
+  font-weight: 700;
+  font-size: 18px;
+  color: #8b0000;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+  .imageContainer {
+    height: 240px;
+  }
+
+  .imgTitle {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 960px) {
+  .imageContainer {
+    height: 200px;
+  }
+
+  .content {
+    padding: 16px 12px;
+  }
+
+  .imgTitle {
+    font-size: 15px;
+  }
+
+  .exploreBtn {
+    padding: 8px 20px !important;
+    font-size: 12px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .imageContainer {
+    height: 200px;
+  }
+
+  .content {
+    padding: 14px 10px;
+  }
+
+  .imgTitle {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .imageContainer {
+    height: 180px;
+  }
+
+  .content {
+    padding: 12px 10px;
+  }
+
+  .imgTitle {
+    font-size: 13px;
+  }
+
+  .exploreBtn {
+    padding: 8px 16px !important;
+    font-size: 11px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .imageContainer {
+    height: 150px;
+  }
+
+  .imgTitle {
+    font-size: 12px;
+  }
+
+  .content {
+    padding: 10px 8px;
+  }
+}

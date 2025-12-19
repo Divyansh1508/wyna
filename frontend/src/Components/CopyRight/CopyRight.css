@@ -1,0 +1,238 @@
+/* Modern Footer Styling - Red & Gold Theme */
+
+.footer {
+  background: linear-gradient(135deg, #1a0000 0%, #3a0000 100%);
+  color: white;
+  padding: 80px 20px 30px;
+  margin-top: 100px;
+  border-top: 2px solid #ffd700;
+}
+
+/* Footer Content */
+.footer-content {
+  margin-bottom: 60px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.footer-title {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  color: #ffd700 !important;
+  margin-bottom: 20px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+}
+
+.footer-text {
+  font-size: 14px !important;
+  color: #e6c7c7 !important;
+  line-height: 1.8 !important;
+  margin-bottom: 12px !important;
+}
+
+/* Footer Links */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-link {
+  font-size: 14px;
+  color: #d4b3b3;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.footer-link:hover {
+  color: #ffd700;
+  padding-left: 8px;
+}
+
+/* Newsletter Subscription */
+.footer-subscribe {
+  display: flex;
+  gap: 0;
+  margin-top: 15px;
+}
+
+.footer-input {
+  flex: 1;
+  border-radius: 0 !important;
+}
+
+.footer-input input {
+  background: rgba(255, 255, 255, 0.9);
+  color: #1a1a1a;
+  font-size: 14px;
+  padding: 10px 12px;
+}
+
+.footer-input input::placeholder {
+  color: #999;
+}
+
+.footer-subscribe-btn {
+  background-color: #d4af37 !important;
+  color: #1a1a1a !important;
+  padding: 10px 24px !important;
+  font-weight: 700 !important;
+  border-radius: 0 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  font-size: 13px !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+}
+
+.footer-subscribe-btn:hover {
+  background-color: white !important;
+  color: #1a1a1a !important;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  gap: 20px;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.social-icon:hover {
+  background-color: #d4af37;
+  color: #1a1a1a;
+  transform: translateY(-3px);
+}
+
+/* Copyright */
+.footer-copyright {
+  font-size: 13px !important;
+  color: #999 !important;
+  text-align: center;
+  flex: 1;
+}
+
+.footer-policy-link {
+  color: #d4af37;
+  margin: 0 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-policy-link:hover {
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .footer {
+    padding: 60px 20px 30px;
+  }
+
+  .footer-content {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 50px 15px 25px;
+  }
+
+  .footer-title {
+    font-size: 14px !important;
+    margin-bottom: 15px !important;
+  }
+
+  .footer-text {
+    font-size: 13px !important;
+  }
+
+  .footer-link {
+    font-size: 13px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .footer-copyright {
+    text-align: center;
+  }
+
+  .footer-subscribe {
+    flex-direction: column;
+  }
+
+  .footer-subscribe-btn {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 40px 10px 20px;
+  }
+
+  .footer-content {
+    margin-bottom: 30px;
+    padding-bottom: 30px;
+  }
+
+  .footer-title {
+    font-size: 13px !important;
+    margin-bottom: 12px !important;
+  }
+
+  .footer-text {
+    font-size: 12px !important;
+  }
+
+  .footer-link {
+    font-size: 12px;
+  }
+
+  .social-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+
+  .footer-copyright {
+    font-size: 12px !important;
+  }
+
+  .footer-policy-link {
+    margin: 0 4px;
+  }
+}
